@@ -60,7 +60,7 @@ bool findAGD(librevenge::RVNGInputStream *input)
           }
         }
       }
-      input->seek(length, librevenge::RVNG_SEEK_CUR);
+      skipForward(input, long(length));
     }
   }
   return false;
